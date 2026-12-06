@@ -2,6 +2,8 @@
 
 Prototype de détection d'anomalies **non supervisée** sur le jeu public [SKAB](https://github.com/waico/SKAB) (Skoltech Anomaly Benchmark, 8 capteurs, 1 mesure par seconde, banc de circulation d'eau). Il compare trois détecteurs (isolation forest, ECOD de PyOD, autoencodeur PyTorch), mesure précision, rappel et fausses alarmes, détecte des ruptures, et expose le tout via un tableau de bord Streamlit et une API FastAPI.
 
+> **English summary.** Unsupervised anomaly detection prototype on the public SKAB benchmark (8 sensors, water circulation test bench). It compares isolation forest, ECOD and a PyTorch autoencoder with a per-run protocol, change point detection (ruptures), a Streamlit dashboard, a FastAPI service and tests. The autoencoder reaches an AUROC of 0.88 with a false alarm rate of 0.34 on 16 runs. Read the numbers with care: 66% of evaluated points are anomalous, so an always-alarm baseline already scores F1 = 0.80. Limits and a failed transfer test are documented in [`results/report.md`](results/report.md).
+
 Statut : **prototype**. Pas de Docker, pas de multi-équipements, évalué sur un seul banc.
 
 ## Résultats (protocole par essai, 16 essais `valve1`)
